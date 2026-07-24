@@ -1,0 +1,2 @@
+# Resampling-techniques-on-imbalanced-creditcard-fraud-detection
+This project is about evaluating the effect of resampling techniques(SMOTE &amp; RUS) on imbalanced dataset, seeing how three selected models perform without applying resampling techniques and how they perfom when resampling techniques are applied. This project is just to investigate if resampling have great effect on model's performance.
